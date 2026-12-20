@@ -7,13 +7,13 @@
     "venue": "Tangoschool Cuartito Azul, Schoterbosstraat 17"
   },
   "links": {
-    "website": "https://www.ellipsisrope.com/",
-    "fetlife": "https://fetlife.com/events/1992419",
-    "mailingList": "https://www.ellipsisrope.com/",
+    "website": "https://ellipsisrope.com/",
+    "fetlife": "https://fetlife.com/Ellipsis",
+    "mailingList": "https://ellipsisrope.com/",
     "contactEmail": "tickets@ellipsisrope.com"
   },
-  "status": "waiting_list",
-  "lastUpdated": "2026-04-29",
+  "status": "tba",
+  "lastUpdated": "2026-12-19",
   "historicalEditions": [
     {
       "startDate": "2019-06-13",
@@ -50,15 +50,24 @@
       "soldOutDate": null,
       "internalSourceNotes": "sourceEventId=1646813 (FetLife event). Discussion createdAt=2025-03-19 announces registration timing; discussion createdAt=2025-04-06 confirms registration opened.",
       "externalSourceNotes": "Confirmed by the official FetLife event listing. The organiser announced registration timing in mid-March and opened registration in early April."
+    },
+    {
+      "startDate": "2026-07-02",
+      "endDate": "2026-07-05",
+      "announcementDate": "2026-03-13",
+      "ticketSaleDate": "2026-03-28",
+      "soldOutDate": null,
+      "internalSourceNotes": "sourceEventId=1992419 (FetLife event, now titled '[Registration: Closed] 2-5/7/26 ... RopeLinked X'). Registration window 28-29 March 2026, tickets allocated by lottery, then an automated waiting list. The RopeLinked XI event page links 'Impressions of RopeLinked X', so the edition ran. No sell-out date: lottery allocation has no single sold-out moment.",
+      "externalSourceNotes": "RopeLinked X ran in July 2026. Registration was open on 28-29 March, with tickets allocated by lottery and a waiting list after that."
     }
   ],
   "nextEdition": {
-    "startDate": "2026-07-02",
-    "endDate": "2026-07-05",
-    "announcementDate": "2026-03-13",
-    "ticketSaleDate": "2026-03-28",
-    "ticketUrl": "https://forms.gle/JKutzmCWvGUmaDh19",
-    "status": "waiting_list"
+    "startDate": null,
+    "endDate": null,
+    "announcementDate": null,
+    "ticketSaleDate": null,
+    "ticketUrl": "https://ellipsisrope.com/",
+    "status": "tba"
   },
   "cancelledEditions": [
     {

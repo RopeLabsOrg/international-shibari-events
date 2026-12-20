@@ -8,12 +8,12 @@
   },
   "links": {
     "website": "https://felixruckert.de/2015/10/01/eurix/",
-    "fetlife": "https://fetlife.com/events/1930140",
+    "fetlife": "https://fetlife.com/events/2027/04/12/eurix-no-30-the-european-rigger-model-exchange-73us09",
     "mailingList": null,
     "contactEmail": "jana.felixruckert@gmx.de"
   },
-  "status": "scheduled",
-  "lastUpdated": "2026-04-29",
+  "status": "sold_out",
+  "lastUpdated": "2026-12-19",
   "historicalEditions": [
     {
       "startDate": "2013-04-22",
@@ -119,9 +119,9 @@
     "startDate": "2027-04-12",
     "endDate": "2027-04-17",
     "announcementDate": "2026-02-11",
-    "ticketSaleDate": null,
+    "ticketSaleDate": "2026-10-31",
     "ticketUrl": "https://felixruckert.de/2015/10/01/eurix/",
-    "status": "scheduled"
+    "status": "sold_out"
   },
   "cancelledEditions": [
     {

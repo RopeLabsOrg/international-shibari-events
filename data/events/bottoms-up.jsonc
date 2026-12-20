@@ -8,12 +8,12 @@
   },
   "links": {
     "website": "https://docs.roguerope.be/",
-    "fetlife": null,
-    "mailingList": "https://docs.roguerope.be/docs/practical/participation/",
-    "contactEmail": null
+    "fetlife": "https://fetlife.com/RogueRope",
+    "mailingList": null,
+    "contactEmail": "contact@roguerope.be"
   },
   "status": "tba",
-  "lastUpdated": "2026-04-24",
+  "lastUpdated": "2026-12-19",
   "historicalEditions": [
     {
       "startDate": "2024-01-04",
@@ -48,7 +48,7 @@
     "endDate": null,
     "announcementDate": null,
     "ticketSaleDate": null,
-    "ticketUrl": "https://docs.roguerope.be/docs/practical/participation/",
+    "ticketUrl": null,
     "status": "tba"
   }
 }

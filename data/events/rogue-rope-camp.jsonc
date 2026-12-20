@@ -8,12 +8,12 @@
   },
   "links": {
     "website": "https://docs.roguerope.be/",
-    "fetlife": null,
-    "mailingList": "https://docs.roguerope.be/docs/contact/",
-    "contactEmail": null
+    "fetlife": "https://fetlife.com/RogueRope",
+    "mailingList": null,
+    "contactEmail": "contact@roguerope.be"
   },
-  "status": "sold_out",
-  "lastUpdated": "2026-04-24",
+  "status": "tba",
+  "lastUpdated": "2026-12-19",
   "historicalEditions": [
     {
       "startDate": "2023-08-02",
@@ -41,14 +41,23 @@
       "soldOutDate": null,
       "internalSourceNotes": "Announced via commit 1c2463c (2025-04-06, github.com/RogueRope/docs): 'We back baby.' First 6-day edition (added Tuesday Build Day vs prior 5-day format). End-year typo '10/08/2024' fixed in commit c5812b6 (2025-04-11). Ticket sale opened 2025-05-05 20:00 per same commit: 'Tickets go on sale May 5th at 20:00.' Price 200 EUR.",
       "externalSourceNotes": "First six-day edition (a Tuesday Build Day was added to the prior five-day format). Announcement and ticket-sale opening dates confirmed by the public docs repo."
+    },
+    {
+      "startDate": "2026-08-04",
+      "endDate": "2026-08-09",
+      "announcementDate": "2026-03-07",
+      "ticketSaleDate": "2026-04-15",
+      "soldOutDate": "2026-04-22",
+      "internalSourceNotes": "Dates Tue-Sun 4-9 Aug 2026, sale 2026-04-15 20:00, price 200 EUR per docs.roguerope.be/docs/practical/tickets/ (RRC26 content migrated in commit 7ea1260, 2026-03-30; sale time added in c08c348, 2026-04-08, github.com/RogueRope/docs). announcementDate 2026-03-07 carried over from the previous nextEdition entry; not re-verified in the repo log. Sold out: FetLife discussion on event fetlife.com/events/2026/08/04/rogue-rope-camp-26-2izt5i posted 2026-04-22 ('We're sold out!', waiting list at shop.gogogonzo.be/RRC26/waitinglist); a 2026-06-07 discussion said the waiting list was long and unlikely to move. Took place: kitchen/allergen prep commits in RogueRope/docs through 2026-07-27. shop.gogogonzo.be/RRC26/ now reads 'The booking period for this event is over.'",
+      "externalSourceNotes": "Six-day edition near Sint-Niklaas. Tickets opened on 15 April 2026 and sold out within a week, after which a waiting list ran."
     }
   ],
   "nextEdition": {
-    "startDate": "2026-08-04",
-    "endDate": "2026-08-09",
-    "announcementDate": "2026-03-07",
-    "ticketSaleDate": "2026-04-15",
-    "ticketUrl": "https://shop.gogogonzo.be/RRC26/waitinglist",
-    "status": "sold_out"
+    "startDate": null,
+    "endDate": null,
+    "announcementDate": null,
+    "ticketSaleDate": null,
+    "ticketUrl": null,
+    "status": "tba"
   }
 }

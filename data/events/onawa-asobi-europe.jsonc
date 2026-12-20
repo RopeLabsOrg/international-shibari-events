@@ -9,11 +9,11 @@
   "links": {
     "website": "https://www.onawa-europe.com/",
     "fetlife": "https://fetlife.com/BeShibari",
-    "mailingList": "https://www.onawa-europe.com/tickets",
+    "mailingList": "https://www.shibarilounge.com/subscribers",
     "contactEmail": "shibariloungeantwerp@gmail.com"
   },
-  "status": "scheduled",
-  "lastUpdated": "2026-04-24",
+  "status": "tba",
+  "lastUpdated": "2026-12-19",
   "historicalEditions": [
     {
       "startDate": "2020-02-22",
@@ -50,14 +50,23 @@
       "soldOutDate": null,
       "internalSourceNotes": "Edition 4. Confirmed via Wayback web.archive.org/web/20250906040146/onawa-europe.com/onawa-2025 ('27 & 28 September'). announce/ticket dates are 2025-06-20 upper bounds (homepage already showed full lineup + 'Buy Your Tickets Here' button by then). True dates likely earlier (between 2025-03-27 and 2025-06-20).",
       "externalSourceNotes": "Dates confirmed by archived snapshots of the official site. Announcement and ticket-sale dates are upper bounds; both likely opened earlier in spring 2025."
+    },
+    {
+      "startDate": "2026-09-26",
+      "endDate": "2026-09-27",
+      "announcementDate": "2025-10-13",
+      "ticketSaleDate": "2026-03-06",
+      "soldOutDate": null,
+      "internalSourceNotes": "Edition 5. Dates from onawa-europe.com/onawa-2026-festival-page and shibarilounge.com/events/onawa-asobi-festival-europe-2026-pre-registration ('26-27 September 2026', now 'Registration is closed'). Announcement: Wayback 20251013220321 homepage 'Next Edition - 26 & 27 September 2025 [sic] - Save the dates'; 20260209 says '26 & 27 September 2026'. Ticket pre-registration upper bound: Wayback 20260306114436 homepage gained 'Tickets 2026 Pre-registration' (absent 20260209084535). onawa-europe.com/tickets returns 404 since 2026-08-31 capture. Took place per homepage 2026-10-08 capture (2026 line-up, 'What amazing weekends!'); no post-event report.",
+      "externalSourceNotes": "Fifth edition at Shibari Lounge Antwerp. Ticketing ran as a pre-registration through Shibari Lounge; the opening date is an upper bound from archived snapshots of the official site."
     }
   ],
   "nextEdition": {
-    "startDate": "2026-09-26",
-    "endDate": "2026-09-27",
-    "announcementDate": "2025-10-13",
+    "startDate": null,
+    "endDate": null,
+    "announcementDate": null,
     "ticketSaleDate": null,
-    "ticketUrl": "https://www.onawa-europe.com/tickets",
-    "status": "scheduled"
+    "ticketUrl": "https://www.onawa-europe.com/",
+    "status": "tba"
   }
 }

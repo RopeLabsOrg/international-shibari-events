@@ -8,12 +8,12 @@
   },
   "links": {
     "website": "https://felixruckert.de/2015/10/01/eurix/",
-    "fetlife": "https://fetlife.com/events/2034177",
+    "fetlife": "https://fetlife.com/FelixRuckert",
     "mailingList": null,
     "contactEmail": "jana.felixruckert@gmx.de"
   },
-  "status": "on_sale",
-  "lastUpdated": "2026-04-24",
+  "status": "scheduled",
+  "lastUpdated": "2026-12-19",
   "historicalEditions": [
     {
       "startDate": "2012-09-10",
@@ -140,14 +140,23 @@
       "soldOutDate": "2025-07-19",
       "internalSourceNotes": "sourceEventId=1798958 (FetLife event). Wayback 2023-12-11 snapshot lists No XXVII in 'coming up' (announcement upper bound). Wayback 2025-05-14 snapshot shows 'Registration is open!' on No 27 banner (ticket-sale upper bound). Wayback 2025-07-19 snapshot states 'THE FESTIVAL IS SOLD OUT! (Some places left in the Absolute Beginner Course)'",
       "externalSourceNotes": "Confirmed by the official FetLife event listing. Announcement, ticket-sale, and sold-out dates are upper bounds taken from archived snapshots of the official EURIX page."
+    },
+    {
+      "startDate": "2026-10-19",
+      "endDate": "2026-10-24",
+      "announcementDate": "2025-05-14",
+      "ticketSaleDate": "2026-01-24",
+      "soldOutDate": "2026-09-13",
+      "internalSourceNotes": "sourceEventId=2034177 (FetLife event). EURIX No XXIX. Announcement and ticket-sale dates carried over from the pre-edition record (Wayback upper bounds). Wayback 2026-08-14 snapshot of felixruckert.de/2015/10/01/eurix/ has no sold-out line; 2026-09-13 snapshot states 'The festival is sold out!!' (sold-out upper bound). Edition took place: IKSK_Berlin posted the album 'EURIX No IXXX October 2026' on FetLife.",
+      "externalSourceNotes": "EURIX No XXIX ran in October 2026 and sold out by mid-September, per archived snapshots of the official EURIX page. Dates are upper bounds."
     }
   ],
   "nextEdition": {
-    "startDate": "2026-10-19",
-    "endDate": "2026-10-24",
-    "announcementDate": "2025-05-14",
-    "ticketSaleDate": "2026-01-24",
+    "startDate": "2027-10-11",
+    "endDate": "2027-10-16",
+    "announcementDate": "2026-08-14",
+    "ticketSaleDate": null,
     "ticketUrl": "https://felixruckert.de/2015/10/01/eurix/",
-    "status": "on_sale"
+    "status": "scheduled"
   }
 }

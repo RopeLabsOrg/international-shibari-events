@@ -35,14 +35,14 @@ describe("buyer guide website", () => {
   it("derives next dates from historical cadence when next edition dates are missing", () => {
     const summaries = getEventSummaries(loadEventsData());
     const bottomsUp = summaries.find((summary) => summary.event.slug === "bottoms-up");
-    const ropeLinkedWinter = summaries.find((summary) => summary.event.slug === "ropelinked-winter-edition");
+    const ropeLinkedSummer = summaries.find((summary) => summary.event.slug === "ropelinked-summer-edition");
 
     expect(bottomsUp).toBeDefined();
-    expect(ropeLinkedWinter).toBeDefined();
+    expect(ropeLinkedSummer).toBeDefined();
     expect(bottomsUp?.nextDate.value).not.toBeNull();
-    expect(ropeLinkedWinter?.nextDate.value).not.toBeNull();
+    expect(ropeLinkedSummer?.nextDate.value).not.toBeNull();
     expect(bottomsUp?.nextDate.isEstimated).toBe(true);
-    expect(ropeLinkedWinter?.nextDate.isEstimated).toBe(true);
+    expect(ropeLinkedSummer?.nextDate.isEstimated).toBe(true);
   });
 
   it("renders home cards with sort control and filters", async () => {

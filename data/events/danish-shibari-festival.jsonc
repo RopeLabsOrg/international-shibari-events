@@ -12,8 +12,8 @@
     "mailingList": null,
     "contactEmail": null
   },
-  "status": "sold_out",
-  "lastUpdated": "2026-03-29",
+  "status": "on_sale",
+  "lastUpdated": "2026-12-19",
   "historicalEditions": [
     {
       "startDate": "2025-08-14",
@@ -21,16 +21,25 @@
       "announcementDate": "2024-11-20",
       "ticketSaleDate": "2024-11-20",
       "soldOutDate": null,
-      "internalSourceNotes": "Official MyShibari page for the 2025 edition confirms date range and sold-out status: https://myshibari.dk/en/begivenheder/danish-shibari-festival-2025-2/. Event usually announced late in the previous year.",
+      "internalSourceNotes": "Official MyShibari page for the 2025 edition confirms date range and sold-out status: https://myshibari.dk/en/begivenheder/danish-shibari-festival-2025-2/ (404 as of 2026-12-19, site moved to /events/ paths). Event usually announced late in the previous year.",
       "externalSourceNotes": "Dates and sold-out status confirmed by the official MyShibari event page. Editions are typically announced late in the previous year."
+    },
+    {
+      "startDate": "2026-08-13",
+      "endDate": "2026-08-16",
+      "announcementDate": "2025-11-15",
+      "ticketSaleDate": "2025-11-15",
+      "soldOutDate": null,
+      "internalSourceNotes": "IV Danish Shibari Festival. https://myshibari.dk/en/events/danish-shibari-festival-2026-2/ (old /en/begivenheder/ path redirects there) still shows 'On August 13-16 2026, IV DANISH SHIBARI FESTIVAL will take place' and 'The event is SOLD OUT. Contact us to get on the waiting list.' (checked 2026-12-19). Sell-out date not recorded; announcement/sale dates carried over from the previous record, not re-verified.",
+      "externalSourceNotes": "The fourth festival ran 13-16 August 2026 and sold out, with a waiting list by email. The date it sold out was not recorded."
     }
   ],
   "nextEdition": {
-    "startDate": "2026-08-13",
-    "endDate": "2026-08-16",
-    "announcementDate": "2025-11-15",
-    "ticketSaleDate": "2025-11-15",
-    "ticketUrl": "https://myshibari.dk/en/begivenheder/danish-shibari-festival-2026-2/",
-    "status": "sold_out"
+    "startDate": "2027-08-19",
+    "endDate": "2027-08-22",
+    "announcementDate": "2026-11-14",
+    "ticketSaleDate": "2026-11-14",
+    "ticketUrl": "https://myshibari.dk/en/events/danish-shibari-festival-2027-2/",
+    "status": "on_sale"
   }
 }

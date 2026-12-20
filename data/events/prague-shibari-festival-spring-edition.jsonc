@@ -8,12 +8,12 @@
   },
   "links": {
     "website": "https://www.pragueshibari.com/",
-    "fetlife": "https://fetlife.com/events/1925007",
+    "fetlife": "https://fetlife.com/events/2287042",
     "mailingList": null,
     "contactEmail": null
   },
   "status": "sold_out",
-  "lastUpdated": "2026-04-24",
+  "lastUpdated": "2026-12-19",
   "historicalEditions": [
     {
       "startDate": "2022-03-18",
@@ -41,14 +41,23 @@
       "soldOutDate": null,
       "internalSourceNotes": "sourceEventId=1468076 (FetLife event). Announcement post pragueshibari.com/2024/prague-shibari-festival-2024-spring/ published 21.02.2024; first batch 29.02.2024 23:00 CET, second batch 07.03.2024. Event page shows sold out but no dated sold-out post on-site.",
       "externalSourceNotes": "Announcement and ticket-sale opening dates confirmed by dedicated posts on the official site. Tickets were released in two batches; the festival sold out but no dated sell-out post was published."
+    },
+    {
+      "startDate": "2026-05-15",
+      "endDate": "2026-05-17",
+      "announcementDate": "2025-11-13",
+      "ticketSaleDate": "2025-11-20",
+      "soldOutDate": null,
+      "internalSourceNotes": "sourceEventId=1925007 (FetLife event, retitled 'Prague Shibari Festival 2026 spring (sold out)', shows 'Event has ended', 181 RSVPs; first host discussion post 2025-11-14). Announcement/ticket-sale dates carried over from the 2026-04-24 record (ticket page pragueshibari.com/events/tickets-2026-05-15/, now removed). No dated sold-out post found.",
+      "externalSourceNotes": "Took place 15-17 May 2026 and sold out; the official FetLife listing carries the sold-out label but no sell-out date was published."
     }
   ],
   "nextEdition": {
-    "startDate": "2026-05-15",
-    "endDate": "2026-05-17",
-    "announcementDate": "2025-11-13",
-    "ticketSaleDate": "2025-11-20",
-    "ticketUrl": "https://www.pragueshibari.com/events/tickets-2026-05-15/",
+    "startDate": "2027-05-28",
+    "endDate": "2027-05-30",
+    "announcementDate": "2026-08-28",
+    "ticketSaleDate": "2026-08-28",
+    "ticketUrl": "https://www.pragueshibari.com/events/tickets-2027-05-28/",
     "status": "sold_out"
   }
 }

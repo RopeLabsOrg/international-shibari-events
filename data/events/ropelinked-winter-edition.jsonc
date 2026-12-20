@@ -7,13 +7,13 @@
     "venue": "Tangoschool Cuartito Azul, Schoterbosstraat 17"
   },
   "links": {
-    "website": "https://www.ellipsisrope.com/",
-    "fetlife": "https://fetlife.com/events/1863371",
-    "mailingList": "https://www.ellipsisrope.com/",
+    "website": "https://ellipsisrope.com/",
+    "fetlife": "https://fetlife.com/events/2027/01/07/registration-oct-10-11-7-10-1-27-ellipsis-rope-events-foundation-rotterdam-ropelinked-xi-5sc1is",
+    "mailingList": "https://ellipsisrope.com/",
     "contactEmail": "tickets@ellipsisrope.com"
   },
-  "status": "tba",
-  "lastUpdated": "2026-03-29",
+  "status": "waiting_list",
+  "lastUpdated": "2026-12-19",
   "historicalEditions": [
     {
       "startDate": "2024-01-04",
@@ -44,11 +44,11 @@
     }
   ],
   "nextEdition": {
-    "startDate": null,
-    "endDate": null,
-    "announcementDate": null,
-    "ticketSaleDate": null,
-    "ticketUrl": "https://www.ellipsisrope.com/",
-    "status": "tba"
+    "startDate": "2027-01-07",
+    "endDate": "2027-01-10",
+    "announcementDate": "2026-09-26",
+    "ticketSaleDate": "2026-10-10",
+    "ticketUrl": "https://fetlife.com/events/2027/01/07/registration-oct-10-11-7-10-1-27-ellipsis-rope-events-foundation-rotterdam-ropelinked-xi-5sc1is",
+    "status": "waiting_list"
   }
 }

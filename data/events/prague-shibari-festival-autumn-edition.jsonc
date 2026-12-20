@@ -8,12 +8,12 @@
   },
   "links": {
     "website": "https://www.pragueshibari.com/",
-    "fetlife": "https://fetlife.com/events/1941040",
+    "fetlife": "https://fetlife.com/events/2287828",
     "mailingList": null,
     "contactEmail": null
   },
   "status": "sold_out",
-  "lastUpdated": "2026-04-24",
+  "lastUpdated": "2026-12-19",
   "historicalEditions": [
     {
       "startDate": "2021-09-03",
@@ -59,14 +59,23 @@
       "soldOutDate": null,
       "internalSourceNotes": "sourceEventId=1795416 (FetLife event). Announcement post pragueshibari.com/2025/prague-shibari-festival-2025-autumn/ published 29.05.2025; first batch 10.06.2025 23:00, second batch 17.06.2025 23:00. Event page shows sold out but no dated sold-out post on-site.",
       "externalSourceNotes": "Announcement and ticket-sale opening dates confirmed by dedicated posts on the official site. Tickets were released in two batches; the festival sold out but no dated sell-out post was published."
+    },
+    {
+      "startDate": "2026-09-11",
+      "endDate": "2026-09-13",
+      "announcementDate": "2025-11-13",
+      "ticketSaleDate": null,
+      "soldOutDate": null,
+      "internalSourceNotes": "sourceEventId=1941040 (FetLife event, 'Event has ended', 183 RSVPs). Schedule post pragueshibari.com/2026/schedule-2026-autumn/ ('11-13.9.2026'). Host discussion post 2025-12-16: 'we will open registration for the second batch of tickets on December 22, 2025, at 23:00' after duplicate/unpaid bookings; first-batch date not found. Record of 2026-04-24 had status sold_out; no dated sold-out post.",
+      "externalSourceNotes": "Took place 11-13 September 2026. Tickets went out in two batches, the second on 22 December 2025; the first-batch and sell-out dates were not published."
     }
   ],
   "nextEdition": {
-    "startDate": "2026-09-11",
-    "endDate": "2026-09-13",
-    "announcementDate": "2025-11-13",
-    "ticketSaleDate": null,
-    "ticketUrl": "https://www.pragueshibari.com/events/tickets-2026-09-11/",
+    "startDate": "2027-09-10",
+    "endDate": "2027-09-12",
+    "announcementDate": "2026-08-28",
+    "ticketSaleDate": "2026-08-28",
+    "ticketUrl": "https://www.pragueshibari.com/events/tickets-2027-09-10/",
     "status": "sold_out"
   }
 }

@@ -8,12 +8,12 @@
   },
   "links": {
     "website": "https://myshibari.dk/",
-    "fetlife": "https://fetlife.com/events/1862694",
-    "mailingList": "https://myshibari.dk/en/begivenheder/pinse-camp-2026-4/",
+    "fetlife": "https://fetlife.com/MyShibari",
+    "mailingList": null,
     "contactEmail": null
   },
-  "status": "scheduled",
-  "lastUpdated": "2026-03-29",
+  "status": "on_sale",
+  "lastUpdated": "2026-12-19",
   "historicalEditions": [
     {
       "startDate": "2024-05-17",
@@ -32,14 +32,23 @@
       "soldOutDate": null,
       "internalSourceNotes": "sourceEventId=1640265 (FetLife event). CAMP edition from pinse.json. Camp usually announced in late summer with slower ticket turnover.",
       "externalSourceNotes": "Confirmed by the official FetLife event listing. The camp is typically announced in late summer of the previous year, with slower ticket turnover than the festival."
+    },
+    {
+      "startDate": "2026-05-22",
+      "endDate": "2026-05-25",
+      "announcementDate": "2025-08-15",
+      "ticketSaleDate": "2025-08-15",
+      "soldOutDate": null,
+      "internalSourceNotes": "sourceEventId=1862694 (FetLife event, https://fetlife.com/events/2026/05/22/pinse-camp-skensc): May 22-25, Fri 16:00 - Mon 18:00, 162 RSVPs, no cancellation notice (checked 2026-12-19). Wayback has the event page at web.archive.org/web/20250917144005/https://myshibari.dk/dk/begivenheder/pinse-camp-2026/ and /en/begivenheder/pinse-camp-2026-2/ (20250917142538), so it was public by mid-September 2025. Announcement/sale dates carried over from the previous record, not re-verified. Organiser pages for 2026 now 404.",
+      "externalSourceNotes": "Ran 22-25 May 2026 per the organiser's FetLife listing. The event page was public by mid-September 2025."
     }
   ],
   "nextEdition": {
-    "startDate": "2026-05-22",
-    "endDate": "2026-05-25",
-    "announcementDate": "2025-08-15",
-    "ticketSaleDate": "2025-08-15",
-    "ticketUrl": "https://myshibari.dk/en/begivenheder/pinse-camp-2026-4/",
-    "status": "scheduled"
+    "startDate": "2027-05-14",
+    "endDate": "2027-05-17",
+    "announcementDate": "2026-09-29",
+    "ticketSaleDate": "2026-09-29",
+    "ticketUrl": "https://myshibari.dk/en/events/pinse-camp-2027-2/",
+    "status": "on_sale"
   }
 }

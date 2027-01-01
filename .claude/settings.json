@@ -1,0 +1,5 @@
+{
+  "env": {
+    "GIT_CONFIG_PARAMETERS": "'user.signingkey'='~/.ssh/doodleme123.pub'"
+  }
+}
